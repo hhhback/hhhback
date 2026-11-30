@@ -1,16 +1,65 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**hhhback/hhhback** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Junguel Lee (이준걸)
 
-Here are some ideas to get you started:
+**AI/ML Engineer @ NAVER · AirSPACE Intelligence**  
+*Recommendation Systems · LLM User Memory · Agentic AI · Production ML*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Portfolio](https://img.shields.io/badge/Portfolio-hhhback.github.io%2Fmy--profile-03C75A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hhhback.github.io/my-profile/)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-gxzxfkEAAAAJ-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=gxzxfkEAAAAJ)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Junguel_Lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junguel-lee-1a3118200)
+[![Dacon](https://img.shields.io/badge/Dacon-Competition_Profile-111111?style=for-the-badge)](https://dacon.io/myprofile/448300/competition)
+[![Email](https://img.shields.io/badge/Email-i2326%40naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white)](mailto:i2326@naver.com)
+
+</div>
+
+---
+
+### About
+
+I build **production AI systems end-to-end** — from research papers and offline reasoning pipelines to large-scale real-time serving and live user-facing launches on **NAVER Map**.
+
+- **Current**: AI/ML Engineer at **NAVER** (2021.01 – Present), focusing on **POI Recommendation**, **LLM-driven Hierarchical User Memory**, and **Agentic AI**
+- **Education**: M.S. in Industrial & Management Engineering, **Korea University** (AIDA Lab)
+- **Track Record**: **5 Papers** · **5 Patents** (KR / JP) · **5 Production Launches** · **99.6% Offline Efficiency Gain**
+
+---
+
+### Core Systems & Launches
+
+| System / Launch | Domain | Highlights |
+| :--- | :--- | :--- |
+| **[Persona4Rec](https://arxiv.org/abs/2602.21756)** | Offline LLM Reasoning & RecSys | LLM-empowered persona-profiled item indexing for efficient real-time recommendation |
+| **[Hierarchical User Memory](https://openreview.net/forum?id=UFaYIVyALO)** | LLM Memory & POI RecSys | Backward consolidation across multi-level user memory for next-POI recommendation |
+| **NAVER Map ‘발견’ Tab & Place Agent** | Production Agent & Discovery | End-to-end modeling, graph/memory architecture, and service launch (2025.03 – 2026.09) |
+
+---
+
+### Selected Publications & Patents
+
+**Publications**
+- **Hierarchical User Memory with Backward Consolidation for POI Recommendation** — *WWW 2027 (Under Review)* · [OpenReview](https://openreview.net/forum?id=UFaYIVyALO)
+- **Offline Reasoning for Efficient Recommendation: LLM-Empowered Persona-Profiled Item Indexing** — *arXiv 2026* · [arXiv:2602.21756](https://arxiv.org/abs/2602.21756)
+- **Evaluation of Long Short-Term Memory versus Recurrent Neural Networks for Demand Forecasting in Supply Chains** — *Research Square 2023* · [DOI](https://doi.org/10.21203/rs.3.rs-2439421/v1)
+- **Sensor-Based Bearing Fault Detection & Remaining Useful Life Prediction** — *Engineering Failure Analysis 2021 · KDMS 2020*
+
+**Patents (KR / JP)**
+- 지역 지식 그래프 기반 추천 정보 제공 방법 및 시스템 — [`KR102837327B1`](https://patents.google.com/patent/KR102837327B1/ko) · [`KR20250112735A`](https://patents.google.com/patent/KR20250112735A/ko) · [`JP7750610B2`](https://patents.google.com/patent/JP7750610B2/ja)
+- 검색 질의 기반 아이템별 하위 아이템 동적 추천 시스템 — [`KR102796133B1`](https://patents.google.com/patent/KR102796133B1/ko) · [`JP7492994B2`](https://patents.google.com/patent/JP7492994B2/ja)
+
+---
+
+### Featured Repositories
+
+- [`hhhback/my-profile`](https://github.com/hhhback/my-profile) — Interactive AI/ML Engineer portfolio ([Live Site ↗](https://hhhback.github.io/my-profile/))
+- [`hhhback/dacon`](https://github.com/hhhback/dacon) — 11 AI/ML competition solutions (PinSAGE RecSys, LLM QA, Vision, Tabular)
+- [`hhhback/wangganam`](https://github.com/hhhback/wangganam) — Workout & conversation memory engine (Python, 37 unit tests)
+- [`hhhback/interactive-math-labs`](https://github.com/hhhback/interactive-math-labs) — 7 interactive middle-school math labs (HTML/CSS/JS)
+
+---
+
+<div align="center">
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hhhback&layout=compact&theme=default&hide_border=true&title_color=03C75A)
+
+</div>
