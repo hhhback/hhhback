@@ -3,7 +3,7 @@
 # Junguel Lee (이준걸)
 
 **AI/ML Engineer @ NAVER · AirSPACE Intelligence**  
-*Recommendation Systems · LLM User Memory · Agentic AI · Production ML*
+*LLM Memory & Efficient Inference · Recommendation Systems · Agentic AI · Industrial Quality ML*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hhhback.github.io%2Fmy--profile-03C75A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hhhback.github.io/my-profile/)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-gxzxfkEAAAAJ-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=gxzxfkEAAAAJ)
@@ -17,10 +17,10 @@
 
 ### About
 
-I build **production AI systems end-to-end** — from research papers and offline reasoning pipelines to large-scale real-time serving and live user-facing launches on **NAVER Map**.
+I build **production AI systems end-to-end** — from memory-efficient LLM reasoning and hierarchical memory architectures to industrial fault/quality prediction and large-scale real-time serving on **NAVER Map**.
 
-- **Current**: AI/ML Engineer at **NAVER** (2021.01 – Present), focusing on **POI Recommendation**, **LLM-driven Hierarchical User Memory**, and **Agentic AI**
-- **Education**: M.S. in Industrial & Management Engineering, **Korea University** (AIDA Lab)
+- **Current**: AI/ML Engineer at **NAVER** (2021.01 – Present), focusing on **LLM-driven Hierarchical User Memory**, **Offline Reasoning & Prefix/Item Indexing**, and **Agentic AI**
+- **Education**: M.S. in Industrial & Management Engineering, **Korea University** (AIDA Lab — Sensor-based Fault Detection & RUL Prediction)
 - **Track Record**: **5 Papers** · **5 Patents** (KR / JP) · **5 Production Launches** · **99.6% Offline Efficiency Gain**
 
 ---
@@ -29,9 +29,10 @@ I build **production AI systems end-to-end** — from research papers and offlin
 
 | System / Launch | Domain | Highlights |
 | :--- | :--- | :--- |
-| **[Persona4Rec](https://arxiv.org/abs/2602.21756)** | Offline LLM Reasoning & RecSys | LLM-empowered persona-profiled item indexing for efficient real-time recommendation |
-| **[Hierarchical User Memory](https://openreview.net/forum?id=UFaYIVyALO)** | LLM Memory & POI RecSys | Backward consolidation across multi-level user memory for next-POI recommendation |
+| **[Persona4Rec](https://arxiv.org/abs/2602.21756)** | Offline LLM Reasoning & Serving Efficiency | LLM-empowered persona-profiled item indexing achieving 99.6% serving efficiency gain |
+| **[Hierarchical User Memory](https://openreview.net/forum?id=UFaYIVyALO)** | LLM Memory & Context Retrieval | Backward consolidation across multi-level user memory for next-POI recommendation |
 | **NAVER Map ‘발견’ Tab & Place Agent** | Production Agent & Discovery | End-to-end modeling, graph/memory architecture, and service launch (2025.03 – 2026.09) |
+| **LG Product Quality Prediction (1st Place)** | Industrial Quality & Anomaly Detection | End-to-end tabular/sensor feature pipeline and ensemble modeling ([Code ↗](https://github.com/hhhback/dacon/tree/main/LG)) |
 
 ---
 
@@ -51,10 +52,12 @@ I build **production AI systems end-to-end** — from research papers and offlin
 
 ### Featured Repositories
 
+- [`hhhback/dacon`](https://github.com/hhhback/dacon) — Industrial quality prediction (**LG 1st Place**), RAG QA (`hansol-llm`), PinSAGE RecSys, and 11 competition solutions
+- [`hhhback/paper`](https://github.com/hhhback/paper) — LLM memory, hierarchical retrieval, and efficient reasoning literature notes
+- [`hhhback/graph-ml-notebooks`](https://github.com/hhhback/graph-ml-notebooks) — Modular PyTorch Graph RecSys library (`LightGCN`, `GraphSAGE`, `DeepWalk`) & benchmarks
+- [`hhhback/ml-notebooks`](https://github.com/hhhback/ml-notebooks) — LLM quantization, PEFT/LoRA, multimodal (CLIP·BLIP-2), and Korean semantic search (`SBERT+FAISS`)
 - [`hhhback/my-profile`](https://github.com/hhhback/my-profile) — Interactive AI/ML Engineer portfolio ([Live Site ↗](https://hhhback.github.io/my-profile/))
-- [`hhhback/dacon`](https://github.com/hhhback/dacon) — 11 AI/ML competition solutions (PinSAGE RecSys, LLM QA, Vision, Tabular)
-- [`hhhback/wangganam`](https://github.com/hhhback/wangganam) — Workout & conversation memory engine (Python, 37 unit tests)
-- [`hhhback/interactive-math-labs`](https://github.com/hhhback/interactive-math-labs) — 7 interactive middle-school math labs (HTML/CSS/JS)
+- [`hhhback/dev-tools`](https://github.com/hhhback/dev-tools) — Developer utilities, conversational memory engine, and automation monorepo
 
 ---
 
