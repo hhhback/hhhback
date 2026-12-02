@@ -32,7 +32,7 @@ I build **production AI systems end-to-end** — from memory-efficient LLM reaso
 | System / Launch | Domain | Highlights |
 | :--- | :--- | :--- |
 | **[Persona4Rec](https://arxiv.org/abs/2602.21756)** | Offline LLM Reasoning & Serving Efficiency | LLM-empowered persona-profiled item indexing achieving 99.6% serving efficiency gain |
-| **[Hierarchical User Memory](https://openreview.net/forum?id=UFaYIVyALO)** | LLM Memory & Context Retrieval | Backward consolidation across multi-level user memory for next-POI recommendation |
+| **User Memory for Personalization** | LLM Memory & Context Retrieval | Research on using past interactions to improve personalized recommendations |
 | **NAVER Map ‘발견’ Tab & Place Agent** | Production Agent & Discovery | End-to-end modeling, graph/memory architecture, and service launch (2025.03 – 2026.09) |
 | **LG Product Quality Prediction (1st Place)** | Industrial Quality & Anomaly Detection | End-to-end tabular/sensor feature pipeline and ensemble modeling ([Code ↗](https://github.com/hhhback/dacon/tree/main/LG)) |
 
@@ -41,7 +41,6 @@ I build **production AI systems end-to-end** — from memory-efficient LLM reaso
 ### Selected Publications & Patents
 
 **Publications**
-- **Hierarchical User Memory with Backward Consolidation for POI Recommendation** — *WWW 2027 (Under Review)* · [OpenReview](https://openreview.net/forum?id=UFaYIVyALO)
 - **Offline Reasoning for Efficient Recommendation: LLM-Empowered Persona-Profiled Item Indexing** — *arXiv 2026* · [arXiv:2602.21756](https://arxiv.org/abs/2602.21756)
 - **Evaluation of Long Short-Term Memory versus Recurrent Neural Networks for Demand Forecasting in Supply Chains** — *Research Square 2023* · [DOI](https://doi.org/10.21203/rs.3.rs-2439421/v1)
 - **Sensor-Based Bearing Fault Detection & Remaining Useful Life Prediction** — *Engineering Failure Analysis 2021 · KDMS 2020*
