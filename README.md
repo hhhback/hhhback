@@ -5,6 +5,7 @@
 **AI/ML Engineer @ NAVER · AirSPACE Intelligence**  
 *LLM Memory & Efficient Inference · Recommendation Systems · Agentic AI · Industrial Quality ML*
 
+[![N INNOVATION 2025](https://img.shields.io/badge/N_INNOVATION_2025-TOP_2_(Silver)-03C75A?style=for-the-badge&logo=naver&logoColor=white)](https://www.navercorp.com/story/storyDetail?seq=34270)
 [![Portfolio](https://img.shields.io/badge/Portfolio-hhhback.github.io%2Fmy--profile-03C75A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hhhback.github.io/my-profile/)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-gxzxfkEAAAAJ-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=gxzxfkEAAAAJ)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Junguel_Lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junguel-lee-1a3118200)
@@ -19,6 +20,7 @@
 
 I build **production AI systems end-to-end** — from memory-efficient LLM reasoning and hierarchical memory architectures to industrial fault/quality prediction and large-scale real-time serving on **NAVER Map**.
 
+- **Recognition**: **🏆 N INNOVATION AWARD 2025 — TOP 2 (Silver Prize)** ([NAVER Story ↗](https://www.navercorp.com/story/storyDetail?seq=34270)) · **Factory Hack Korea Grand Prize**
 - **Current**: AI/ML Engineer at **NAVER** (2021.01 – Present), focusing on **LLM-driven Hierarchical User Memory**, **Offline Reasoning & Prefix/Item Indexing**, and **Agentic AI**
 - **Education**: M.S. in Industrial & Management Engineering, **Korea University** (AIDA Lab — Sensor-based Fault Detection & RUL Prediction)
 - **Track Record**: **5 Papers** · **5 Patents** (KR / JP) · **5 Production Launches** · **99.6% Offline Efficiency Gain**
